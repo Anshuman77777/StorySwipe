@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activity_genre_selection.xml -->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/rounded_background">
+
+        <!-- Genre Container -->
+        <LinearLayout
+            android:id="@+id/genreContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/genre_container_background"
+            android:layout_marginBottom="24dp"
+            android:elevation="4dp">
+
+            <!-- Genre Chips will be added dynamically here -->
+        </LinearLayout>
+
+        <!-- Continue Button -->
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:elevation="6dp"
+            android:backgroundTint="@color/button"
+            android:textColor="@android:color/white"
+            android:text="CONTINUE"
+            android:textSize="18sp" />
+    </LinearLayout>
+</ScrollView>

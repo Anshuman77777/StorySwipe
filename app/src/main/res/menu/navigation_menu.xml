@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Common Home and Settings items -->
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/fragment_home"
+        android:title="Home" />
+
+
+    <!-- Additional items for different roles -->
+    <item
+        android:id="@+id/nav_post"
+        android:icon="@drawable/fragment_post"
+        android:visible="false"
+        android:title="Post" />
+
+    <item
+        android:id="@+id/nav_moderate"
+        android:icon="@drawable/fragment_moderation"
+        android:visible="false"
+        android:title="Moderating" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/fragment_setting"
+        android:title="Settings" />
+</menu>

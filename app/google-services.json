@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "833161343818",
+    "project_id": "storyswipe11",
+    "storage_bucket": "storyswipe11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833161343818:android:196b2b0a09b6eb056907b3",
+        "android_client_info": {
+          "package_name": "com.example.storyswipe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFkJh4HqUV6hl2oOBvhfkv_8uz7aOQOWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

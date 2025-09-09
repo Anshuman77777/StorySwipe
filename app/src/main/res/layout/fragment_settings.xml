@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragments.SettingsFragment"
+    android:background="@color/background_color">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp"
+            android:clipToPadding="false">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/settings_background_rounded"
+                android:padding="24dp"
+                android:layout_gravity="center">
+
+                <!-- "Change Genre" Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/Genre"
+                    android:layout_width="match_parent"
+                    android:visibility="gone"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:text="Change Genre"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:backgroundTint="@color/primary"
+                    android:layout_marginBottom="16dp"
+                    android:textStyle="bold"
+                    app:cornerRadius="12dp" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/changeUsername"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:text="Change UserName"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:backgroundTint="@color/primary"
+                    android:layout_marginBottom="16dp"
+                    android:textStyle="bold"
+                    app:cornerRadius="12dp" />
+
+                <!-- "Want to Post Your Own Snippets?" Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/changeRole"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+
+                    android:text="Want to Post Your Own Snippets?"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:backgroundTint="@color/primary"
+                    android:layout_marginBottom="16dp"
+                    android:textStyle="bold"
+                    app:cornerRadius="12dp" />
+
+                <!-- "About Us" Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/aboutUs"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:text="About Us"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:backgroundTint="@color/primary"
+                    android:layout_marginBottom="16dp"
+                    android:textStyle="bold"
+                    app:cornerRadius="12dp" />
+
+                <!-- "Signout" Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/Signout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Sign Out"
+                    android:textColor="@color/red"
+                    android:backgroundTint="@color/white"
+                    android:layout_marginBottom="16dp"
+                    android:textStyle="bold"
+                    app:cornerRadius="12dp" />
+
+            </LinearLayout>
+        </ScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>
